@@ -25,6 +25,18 @@
       font-size: 16.5px;
     }
     .wrap { max-width: 780px; margin: 0 auto; padding: 28px 20px 64px; }
+    .langbar { display: flex; gap: 8px; justify-content: flex-end; margin-bottom: 16px; }
+    .lang-btn {
+      border: 1px solid var(--line);
+      background: var(--card);
+      color: var(--muted);
+      border-radius: 999px;
+      padding: 6px 16px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
     header {
       background: var(--card);
       border: 1px solid var(--line);
@@ -49,107 +61,248 @@
     li { margin: 6px 0; }
     code { background: #e8eef6; padding: 2px 6px; border-radius: 6px; font-size: 14px; }
     footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; text-align: center; }
+    [hidden] { display: none !important; }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <header>
-      <h1>Terms of Use (EULA) for Hexa Sort</h1>
-      <p class="meta"><strong>Effective date:</strong> November 29, 2026</p>
-      <p class="meta"><strong>App:</strong> Hexa Sort (<code>com.linhnguyen.hexasort</code>)</p>
-      <p class="meta"><strong>Developer:</strong> Linh Nguyen</p>
-      <p class="meta"><strong>Contact:</strong> <a href="mailto:nlk.linhnguyen@gmail.com">nlk.linhnguyen@gmail.com</a></p>
-    </header>
-
-    <h2>1. Acceptance of Terms &amp; Eligibility</h2>
-    <p>
-      By downloading, installing, or playing <strong>Hexa Sort</strong> (package ID
-      <code>com.linhnguyen.hexasort</code>), you agree to these Terms of Use ("Terms") and our
-      <a href="app-policy-hexa-sort.html">Privacy Policy</a>. If you do not agree, do not use the app.
-    </p>
-    <p>
-      You must be at least <strong>13 years old</strong> (or the applicable minimum age of digital consent in your
-      country) to use the app. If you are under the age of majority where you live, you confirm that your parent or
-      legal guardian has reviewed and agreed to these Terms, including any in-app purchases.
-    </p>
-
-    <h2>2. License &amp; Permitted Use</h2>
-    <p>
-      Linh Nguyen grants you a limited, non-exclusive, non-transferable, revocable license to download and use Hexa Sort
-      on compatible Android or iOS devices solely for your personal, non-commercial entertainment. For iOS downloads,
-      these Terms supplement Apple's Standard End User License Agreement; Google Play purchases are also subject to the
-      Google Play Terms of Service.
-    </p>
-
-    <h2>3. Virtual Currency &amp; In-Game Items</h2>
-    <p>
-      The app includes virtual items such as Coins, Meta Stars, Hearts, Boosters (Hammer, Swap, and Refresh), temporary
-      ad-free passes, and cosmetic themes ("Virtual Items"). Virtual Items have no real-world monetary value, cannot be
-      redeemed for cash or property, and cannot be sold, traded, or transferred outside the app.
-    </p>
-
-    <h2>4. In-App Purchases &amp; Auto-Renewable VIP Pass Subscriptions</h2>
-    <p>The app offers optional one-time in-app purchases and auto-renewable subscriptions shown with localized pricing in the store UI:</p>
-    <ul>
-      <li><strong>One-Time Purchases:</strong> <strong>Starter Pack</strong> (coins, boosters, and the Frosted Neon theme), <strong>Remove Ads</strong> (permanent removal of forced interstitial ads and banner ads where enabled), and optional <strong>Consumable Coin &amp; Booster Packs</strong> (coins and/or Hammer, Swap, and Refresh boosters).</li>
-      <li><strong>VIP Pass Subscriptions:</strong> <strong>Weekly VIP</strong> and <strong>Monthly VIP</strong>, providing unlimited hearts, no forced ads, instant access to locked ad cells, unlimited daily archive access, +25% bonus coins on every win, and +25% bonus Meta Stars on every win while active.</li>
-    </ul>
-    <div class="note">
-      <strong>Auto-Renewal &amp; Cancellation Disclosure:</strong> Payment is charged to your Google Play or Apple ID
-      account at confirmation of purchase. VIP Pass subscriptions automatically renew at the displayed price for each
-      billing period (weekly or monthly) unless canceled at least <strong>24 hours</strong> before the end of the
-      current period. Your account will be charged for renewal within 24 hours prior to the end of the current period.
-      You can manage or cancel your subscription anytime in your Google Play or Apple App Store account settings.
+    <div class="langbar">
+      <button type="button" class="lang-btn active" data-set="en" onclick="setLang('en')">English</button>
+      <button type="button" class="lang-btn" data-set="vi" onclick="setLang('vi')">Tiếng Việt</button>
     </div>
-    <p>
-      Use the <strong>Restore Purchases</strong> button in the Shop, VIP Pass modal, or Settings if you reinstall the app
-      or switch devices under the same store account. Refunds are handled exclusively by Google Play or Apple under their
-      store refund policies.
-    </p>
 
-    <h2>5. Advertisements</h2>
-    <p>
-      Non-VIP and non-ad-free sessions may display interstitial ads (and banner ads where enabled), as well as optional
-      rewarded video ads (for revives, unlocking locked cells, free boosters, extra hearts, coin doubling, past daily
-      challenge unlocks, or win-streak protection). Rewarded ads grant rewards only after full ad completion as reported
-      by the ad network SDK.
-    </p>
+    <div data-lang="en">
+      <header>
+        <h1>Terms of Use (EULA) for Hexa Sort</h1>
+        <p class="meta"><strong>Effective date:</strong> December 2, 2026</p>
+        <p class="meta"><strong>App:</strong> Hexa Sort (<code>com.linhnguyen.hexasort</code>)</p>
+        <p class="meta"><strong>Developer:</strong> Linh Nguyen</p>
+        <p class="meta"><strong>Contact:</strong> <a href="mailto:nlk.linhnguyen@gmail.com">nlk.linhnguyen@gmail.com</a></p>
+      </header>
 
-    <h2>6. User Conduct &amp; Anti-Tampering</h2>
-    <p>You agree not to:</p>
-    <ul>
-      <li>Reverse engineer, decompile, disassemble, or modify the app except as permitted by mandatory law.</li>
-      <li>Alter local save files, manipulate device system clocks, automate ad views, or exploit billing flows.</li>
-      <li>Distribute cracked binaries or unauthorized commercial copies of the app.</li>
-    </ul>
+      <h2>1. Acceptance of Terms &amp; Eligibility</h2>
+      <p>
+        By downloading, installing, or playing <strong>Hexa Sort</strong> (package ID
+        <code>com.linhnguyen.hexasort</code>), you agree to these Terms of Use ("Terms") and our
+        <a href="app-policy-hexa-sort.html">Privacy Policy</a>. If you do not agree, do not use the app.
+      </p>
+      <p>
+        You must be at least <strong>13 years old</strong> (or the applicable minimum age of digital consent in your
+        country) to use the app. If you are under the age of majority where you live, you confirm that your parent or
+        legal guardian has reviewed and agreed to these Terms, including any in-app purchases.
+      </p>
 
-    <h2>7. Intellectual Property</h2>
-    <p>
-      All game code, puzzle layouts, visual assets, themes, shaders, sound effects, trademarks, and text in Hexa Sort
-      belong to Linh Nguyen or respective third-party licensors and are protected by copyright and intellectual property
-      laws.
-    </p>
+      <h2>2. License &amp; Permitted Use</h2>
+      <p>
+        Linh Nguyen grants you a limited, non-exclusive, non-transferable, revocable license to download and use Hexa Sort
+        on compatible Android or iOS devices solely for your personal, non-commercial entertainment. For iOS downloads,
+        these Terms supplement Apple's Standard End User License Agreement; Google Play purchases are also subject to the
+        Google Play Terms of Service.
+      </p>
 
-    <h2>8. Disclaimers &amp; Limitation of Liability</h2>
-    <p>
-      Hexa Sort is provided on an "AS IS" and "AS AVAILABLE" basis without warranties of any kind, express or implied.
-      Local progress is saved on your device and may be lost if you uninstall the app or reset your device. To the
-      maximum extent permitted by applicable law, Linh Nguyen is not liable for indirect, incidental, special,
-      consequential, or punitive damages, or loss of local data or virtual items, arising from your use of or inability
-      to use the app.
-    </p>
+      <h2>3. Virtual Currency &amp; In-Game Items</h2>
+      <p>
+        The app includes virtual items such as Coins, Meta Stars, Hearts, Boosters (Hammer, Swap, and Refresh), temporary
+        ad-free passes, and cosmetic themes ("Virtual Items"). Virtual Items have no real-world monetary value, cannot be
+        redeemed for cash or property, and cannot be sold, traded, or transferred outside the app.
+      </p>
 
-    <h2>9. Changes to These Terms &amp; Contact</h2>
-    <p>
-      We may update these Terms from time to time by posting a revised version on this page with an updated effective
-      date. Continued use of the app after changes become effective constitutes acceptance of the revised Terms. If you
-      have questions about these Terms, contact <a href="mailto:nlk.linhnguyen@gmail.com">nlk.linhnguyen@gmail.com</a>.
-    </p>
+      <h2>4. In-App Purchases &amp; Auto-Renewable VIP Pass Subscriptions</h2>
+      <p>The app offers optional one-time in-app purchases and auto-renewable subscriptions shown with localized pricing in the store UI:</p>
+      <ul>
+        <li><strong>One-Time Purchases:</strong> <strong>Starter Pack</strong> (coins, boosters, and the Frosted Neon theme), <strong>Remove Ads</strong> (permanent removal of forced interstitial ads and banner ads where enabled), and optional <strong>Consumable Coin, Booster &amp; Rescue Packs</strong> (coins, Hammer/Swap/Refresh boosters, and/or revive rescue packs).</li>
+        <li><strong>VIP Pass Subscriptions:</strong> <strong>Weekly VIP</strong> and <strong>Monthly VIP</strong>, providing unlimited hearts, no forced ads, instant access to locked ad cells, unlimited daily archive access, +25% bonus coins on every win, and +25% bonus Meta Stars on every win while active.</li>
+      </ul>
+      <div class="note">
+        <strong>Auto-Renewal &amp; Cancellation Disclosure:</strong> Payment is charged to your Google Play or Apple ID
+        account at confirmation of purchase. VIP Pass subscriptions automatically renew at the displayed price for each
+        billing period (weekly or monthly) unless canceled at least <strong>24 hours</strong> before the end of the
+        current period. Your account will be charged for renewal within 24 hours prior to the end of the current period.
+        You can manage or cancel your subscription anytime in your Google Play or Apple App Store account settings.
+      </div>
+      <p>
+        Use the <strong>Restore Purchases</strong> button in the Shop, VIP Pass modal, or Settings if you reinstall the app
+        or switch devices under the same store account. Refunds are handled exclusively by Google Play or Apple under their
+        store refund policies.
+      </p>
 
-    <footer>
-      &copy; 2026 Linh Nguyen · Hexa Sort ·
-      <a href="app-policy-hexa-sort.html">Privacy Policy</a>
-    </footer>
+      <h2>5. Advertisements</h2>
+      <p>
+        Non-VIP and non-ad-free sessions may display interstitial ads (and banner ads where enabled), as well as optional
+        rewarded video ads (for revives, unlocking locked cells, free boosters, extra hearts, coin doubling, past daily
+        challenge unlocks, or win-streak protection). Rewarded ads grant rewards only after full ad completion as reported
+        by the ad network SDK.
+      </p>
+
+      <h2>6. User Conduct &amp; Anti-Tampering</h2>
+      <p>You agree not to:</p>
+      <ul>
+        <li>Reverse engineer, decompile, disassemble, or modify the app except as permitted by mandatory law.</li>
+        <li>Alter local save files, manipulate device system clocks, automate ad views, or exploit billing flows.</li>
+        <li>Distribute cracked binaries or unauthorized commercial copies of the app.</li>
+      </ul>
+
+      <h2>7. Intellectual Property</h2>
+      <p>
+        All game code, puzzle layouts, visual assets, themes, shaders, sound effects, trademarks, and text in Hexa Sort
+        belong to Linh Nguyen or respective third-party licensors and are protected by copyright and intellectual property
+        laws.
+      </p>
+
+      <h2>8. Disclaimers &amp; Limitation of Liability</h2>
+      <p>
+        Hexa Sort is provided on an "AS IS" and "AS AVAILABLE" basis without warranties of any kind, express or implied.
+        Local progress is saved on your device and may be lost if you uninstall the app or reset your device. To the
+        maximum extent permitted by applicable law, Linh Nguyen is not liable for indirect, incidental, special,
+        consequential, or punitive damages, or loss of local data or virtual items, arising from your use of or inability
+        to use the app.
+      </p>
+
+      <h2>9. Changes to These Terms &amp; Contact</h2>
+      <p>
+        We may update these Terms from time to time by posting a revised version on this page with an updated effective
+        date. Continued use of the app after changes become effective constitutes acceptance of the revised Terms. If you
+        have questions about these Terms, contact <a href="mailto:nlk.linhnguyen@gmail.com">nlk.linhnguyen@gmail.com</a>.
+      </p>
+
+      <footer>
+        &copy; 2026 Linh Nguyen · Hexa Sort ·
+        <a href="app-policy-hexa-sort.html">Privacy Policy</a>
+      </footer>
+    </div>
+
+    <div data-lang="vi" hidden>
+      <header>
+        <h1>Điều khoản sử dụng (EULA) - Hexa Sort</h1>
+        <p class="meta"><strong>Ngày hiệu lực:</strong> 02/12/2026</p>
+        <p class="meta"><strong>Ứng dụng:</strong> Hexa Sort (<code>com.linhnguyen.hexasort</code>)</p>
+        <p class="meta"><strong>Nhà phát triển:</strong> Linh Nguyen</p>
+        <p class="meta"><strong>Liên hệ:</strong> <a href="mailto:nlk.linhnguyen@gmail.com">nlk.linhnguyen@gmail.com</a></p>
+      </header>
+
+      <h2>1. Chấp nhận điều khoản &amp; Điều kiện độ tuổi</h2>
+      <p>
+        Khi tải xuống, cài đặt hoặc chơi <strong>Hexa Sort</strong> (mã gói <code>com.linhnguyen.hexasort</code>), bạn
+        đồng ý với các Điều khoản sử dụng này ("Điều khoản") và
+        <a href="app-policy-hexa-sort.html">Chính sách quyền riêng tư</a> của chúng tôi. Nếu không đồng ý, vui lòng ngừng
+        sử dụng ứng dụng.
+      </p>
+      <p>
+        Bạn phải đủ ít nhất <strong>13 tuổi</strong> (hoặc độ tuổi đồng ý kỹ thuật số tối thiểu theo quy định tại quốc gia
+        của bạn) để sử dụng ứng dụng. Nếu bạn chưa đủ tuổi thành niên tại nơi cư trú, bạn xác nhận rằng cha mẹ hoặc người
+        giám hộ hợp pháp đã xem xét và đồng ý với các Điều khoản này, bao gồm mọi giao dịch mua trong ứng dụng.
+      </p>
+
+      <h2>2. Giấy phép &amp; Phạm vi sử dụng hợp lệ</h2>
+      <p>
+        Linh Nguyen cấp cho bạn giấy phép có giới hạn, không độc quyền, không thể chuyển nhượng và có thể thu hồi để tải và
+        chơi Hexa Sort trên các thiết bị Android hoặc iOS tương thích chỉ cho mục đích giải trí cá nhân, phi thương mại. Với
+        bản tải trên iOS, Điều khoản này bổ sung cho Thỏa thuận cấp phép người dùng cuối tiêu chuẩn của Apple; giao dịch mua
+        qua Google Play cũng chịu sự điều chỉnh của Điều khoản dịch vụ Google Play.
+      </p>
+
+      <h2>3. Tiền ảo &amp; Vật phẩm trong game</h2>
+      <p>
+        Ứng dụng bao gồm các vật phẩm ảo như Xu, Meta Stars, Tim, Trợ lực (Đập, Đổi, Làm mới), vé bỏ quảng cáo tạm thời và
+        giao diện trang trí ("Vật phẩm ảo"). Vật phẩm ảo không có giá trị tiền tệ ngoài đời thực, không thể quy đổi thành
+        tiền mặt hay tài sản, và không được bán, trao đổi hoặc chuyển nhượng ra ngoài ứng dụng.
+      </p>
+
+      <h2>4. Mua hàng trong ứng dụng &amp; Gói VIP tự động gia hạn</h2>
+      <p>Ứng dụng cung cấp các gói mua một lần tùy chọn và gói đăng ký tự động gia hạn với mức giá hiển thị theo khu vực trong cửa hàng:</p>
+      <ul>
+        <li><strong>Gói mua một lần:</strong> <strong>Gói Khởi Đầu</strong> (xu, trợ lực và giao diện Frosted Neon), <strong>Gỡ quảng cáo</strong> (loại bỏ vĩnh viễn quảng cáo xen kẽ bắt buộc và banner nếu được bật), cùng các <strong>Gói Xu, Trợ lực &amp; Cứu trợ tiêu hao</strong> (xu, trợ lực Đập/Đổi/Làm mới và/hoặc gói cứu trợ hồi sinh).</li>
+        <li><strong>Gói đăng ký VIP Club:</strong> <strong>VIP Tuần</strong> và <strong>VIP Tháng</strong>, cung cấp tim vô hạn, không quảng cáo bắt buộc, mở ngay ô quảng cáo bị khóa, truy cập kho lưu trữ hằng ngày không giới hạn, thưởng +25% xu mỗi lần thắng và thưởng +25% Meta Stars mỗi lần thắng khi đang hiệu lực.</li>
+      </ul>
+      <div class="note">
+        <strong>Thông báo tự động gia hạn &amp; Hủy gói:</strong> Khoản thanh toán được trừ vào tài khoản Google Play hoặc
+        Apple ID của bạn khi xác nhận mua hàng. Các gói đăng ký VIP Club tự động gia hạn theo mức giá hiển thị cho mỗi chu
+        kỳ thanh toán (hằng tuần hoặc hằng tháng) trừ khi bạn hủy ít nhất <strong>24 giờ</strong> trước khi kết thúc chu kỳ
+        hiện tại. Tài khoản của bạn sẽ bị tính phí gia hạn trong vòng 24 giờ trước thời điểm kết thúc chu kỳ hiện tại. Bạn có
+        thể quản lý hoặc hủy gói đăng ký bất cứ lúc nào trong phần cài đặt tài khoản Google Play hoặc Apple App Store.
+      </div>
+      <p>
+        Hãy sử dụng nút <strong>Khôi phục giao dịch</strong> trong Cửa hàng, hộp thoại VIP Club hoặc phần Cài đặt nếu bạn cài
+        lại ứng dụng hoặc đổi sang thiết bị khác cùng tài khoản cửa hàng. Mọi yêu cầu hoàn tiền do Google Play hoặc Apple xử
+        lý trực tiếp theo chính sách hoàn tiền của cửa hàng.
+      </p>
+
+      <h2>5. Quảng cáo</h2>
+      <p>
+        Các phiên chơi chưa có VIP hoặc chưa gỡ quảng cáo có thể hiển thị quảng cáo xen kẽ (và quảng cáo banner ở nơi được
+        bật), cùng quảng cáo video nhận thưởng tùy chọn (để hồi sinh, mở khóa ô khóa, nhận trợ lực miễn phí, thêm tim, nhân
+        đôi xu, mở khóa thử thách ngày cũ hoặc bảo vệ chuỗi thắng). Quảng cáo nhận thưởng chỉ cộng phần thưởng sau khi bạn
+        xem hết quảng cáo theo xác nhận của SDK mạng quảng cáo.
+      </p>
+
+      <h2>6. Quy tắc ứng xử &amp; Chống can thiệp</h2>
+      <p>Bạn đồng ý không thực hiện các hành vi sau:</p>
+      <ul>
+        <li>Dịch ngược, giải mã, tháo rời mã nguồn hoặc chỉnh sửa ứng dụng trừ trường hợp pháp luật bắt buộc cho phép.</li>
+        <li>Chỉnh sửa tệp lưu cục bộ, thay đổi đồng hồ hệ thống để trục lợi, tự động hóa lượt xem quảng cáo hoặc khai thác lỗi luồng thanh toán.</li>
+        <li>Phát tán bản dựng bẻ khóa hoặc bản sao thương mại trái phép của ứng dụng.</li>
+      </ul>
+
+      <h2>7. Quyền sở hữu trí tuệ</h2>
+      <p>
+        Toàn bộ mã nguồn trò chơi, bố cục màn chơi, tài sản hình ảnh, giao diện, shader, hiệu ứng âm thanh, nhãn hiệu và nội
+        dung chữ trong Hexa Sort thuộc quyền sở hữu của Linh Nguyen hoặc bên cấp phép tương ứng và được bảo vệ bởi pháp luật
+        về bản quyền và sở hữu trí tuệ.
+      </p>
+
+      <h2>8. Miễn trừ bảo đảm &amp; Giới hạn trách nhiệm</h2>
+      <p>
+        Hexa Sort được cung cấp theo nguyên trạng ("AS IS") và khả năng sẵn có ("AS AVAILABLE") mà không kèm theo bất kỳ bảo
+        đảm nào, dù minh thị hay ngụ ý. Tiến độ cục bộ được lưu trên thiết bị của bạn và có thể bị mất nếu bạn gỡ ứng dụng
+        hoặc đặt lại thiết bị. Trong phạm vi tối đa pháp luật cho phép, Linh Nguyen không chịu trách nhiệm đối với mọi thiệt
+        hại gián tiếp, ngẫu nhiên, đặc biệt, hệ quả hoặc mang tính trừng phạt, hay tổn thất dữ liệu cục bộ và vật phẩm ảo
+        phát sinh từ việc bạn sử dụng hoặc không thể sử dụng ứng dụng.
+      </p>
+
+      <h2>9. Thay đổi Điều khoản &amp; Liên hệ</h2>
+      <p>
+        Chúng tôi có thể cập nhật các Điều khoản này theo thời gian bằng cách đăng phiên bản sửa đổi tại trang này kèm ngày
+        hiệu lực mới. Việc bạn tiếp tục sử dụng ứng dụng sau khi thay đổi có hiệu lực đồng nghĩa với việc chấp nhận Điều khoản
+        mới. Nếu có thắc mắc về Điều khoản này, hãy liên hệ <a href="mailto:nlk.linhnguyen@gmail.com">nlk.linhnguyen@gmail.com</a>.
+      </p>
+
+      <footer>
+        &copy; 2026 Linh Nguyen · Hexa Sort ·
+        <a href="app-policy-hexa-sort.html">Chính sách quyền riêng tư</a>
+      </footer>
+    </div>
   </div>
+
+  <script>
+    function setLang(l) {
+      var lang = l === 'vi' ? 'vi' : 'en';
+      document.documentElement.lang = lang;
+      document.title = lang === 'vi'
+        ? 'Điều khoản sử dụng (EULA) - Hexa Sort'
+        : 'Terms of Use (EULA) - Hexa Sort';
+      document.querySelectorAll('[data-lang]').forEach(function (el) {
+        el.hidden = el.getAttribute('data-lang') !== lang;
+      });
+      document.querySelectorAll('.lang-btn').forEach(function (b) {
+        b.classList.toggle('active', b.getAttribute('data-set') === lang);
+      });
+      try { localStorage.setItem('hexa_sort_legal_lang', lang); } catch (e) {}
+    }
+    (function () {
+      var param = '';
+      try { param = new URLSearchParams(window.location.search).get('lang') || ''; } catch (e) {}
+      var saved = '';
+      try { saved = localStorage.getItem('hexa_sort_legal_lang') || ''; } catch (e) {}
+      var initial = 'en';
+      if (param === 'vi' || param === 'en') {
+        initial = param;
+      } else if (saved === 'vi' || saved === 'en') {
+        initial = saved;
+      } else if ((navigator.language || '').toLowerCase().indexOf('vi') === 0) {
+        initial = 'vi';
+      }
+      setLang(initial);
+    })();
+  </script>
 </body>
 </html>

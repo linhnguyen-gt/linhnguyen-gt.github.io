@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index, follow" />
+  <title>Hexa Sort: Merge Puzzle - Overview &amp; Support</title>
+  <style>
+    :root {
+      --primary: #0284c7;
+      --primary-soft: #e0f2fe;
+      --ink: #0f172a;
+      --muted: #475569;
+      --bg: #f4f7fb;
+      --card: #ffffff;
+      --line: #dbe4ef;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.65;
+      font-size: 16.5px;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 28px 20px 64px; }
+    .langbar { display: flex; gap: 8px; justify-content: flex-end; margin-bottom: 16px; }
+    .lang-btn {
+      border: 1px solid var(--line);
+      background: var(--card);
+      color: var(--muted);
+      border-radius: 999px;
+      padding: 6px 16px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    header {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 24px 24px 20px;
+      margin-bottom: 24px;
+    }
+    h1 { color: var(--primary); font-size: 27px; margin: 0 0 10px; line-height: 1.25; }
+    h2 { color: var(--primary); font-size: 20px; margin: 30px 0 10px; }
+    h3 { color: var(--ink); font-size: 17px; margin: 18px 0 6px; }
+    .meta { color: var(--muted); font-size: 15px; margin: 3px 0; }
+    a { color: var(--primary); word-break: break-word; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin: 14px 0;
+    }
+    .note {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--primary);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 18px 0;
+      font-size: 15.5px;
+    }
+    .cta {
+      display: inline-block;
+      margin-top: 8px;
+      background: var(--primary);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-size: 15px;
+    }
+    .cta:hover { opacity: 0.92; }
+    ul { padding-left: 22px; }
+    li { margin: 6px 0; }
+    code { background: #e8eef6; padding: 2px 6px; border-radius: 6px; font-size: 14px; }
+    footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; text-align: center; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="langbar">
+      <button type="button" class="lang-btn active" data-set="en" onclick="setLang('en')">English</button>
+      <button type="button" class="lang-btn" data-set="vi" onclick="setLang('vi')">Tiếng Việt</button>
+    </div>
+
+    <div data-lang="en">
+      <header>
+        <h1>Hexa Sort: Merge Puzzle</h1>
+        <p class="meta"><strong>App ID:</strong> <code>com.linhnguyen.hexasort</code></p>
+        <p class="meta"><strong>Developer:</strong> Linh Nguyen</p>
+        <p class="meta"><strong>Platform:</strong> iOS &amp; Android</p>
+        <p class="meta"><strong>Support Contact:</strong> <a href="mailto:nlk.linhnguyen@gmail.com">nlk.linhnguyen@gmail.com</a></p>
+      </header>
+
+      <h2>About the Game</h2>
+      <p>
+        <strong>Hexa Sort: Merge Puzzle</strong> is a relaxing yet tactical hexagonal stack-and-merge puzzle game. Place
+        colorful tile stacks onto the hex board, watch matching neighboring colors leap and merge automatically, and clear
+        tall stacks of 10 or more matching tiles to trigger cascading <strong>SUPER</strong> chain combos.
+      </p>
+      <ul>
+        <li><strong>Dynamic Board Twists:</strong> Adapt mid-level to surprise obstacles including <strong>Ambush Bombs</strong>, <strong>Frost Creep</strong>, and <strong>Crate Drops</strong> as stages progress.</li>
+        <li><strong>Daily Challenge &amp; 30-Day Archive:</strong> Solve a fresh daily puzzle, replay previous days in the 30-Day Archive, and unlock four <strong>Monthly Milestone</strong> chests.</li>
+        <li><strong>Mastery Road &amp; Visual Themes:</strong> Progress across chapters, earn Win Streak bonuses, collect stars along Mastery Road, and customize your board with unlockable themes such as <strong>Royal Obsidian</strong>.</li>
+        <li><strong>Tactical Boosters:</strong> Use <strong>Hammer</strong>, <strong>Swap</strong>, and <strong>Refresh</strong> whenever you need to clear space or line up a multi-stack combo.</li>
+      </ul>
+
+      <h2 id="support">Support &amp; Contact</h2>
+      <div class="card">
+        <p style="margin-top: 0;">
+          Need help with gameplay, purchases, subscriptions, or bug reports? Email the developer directly and we will respond as soon as possible.
+        </p>
+        <a class="cta" href="mailto:nlk.linhnguyen@gmail.com?subject=Hexa%20Sort%20Support">Email Support (nlk.linhnguyen@gmail.com)</a>
+        <p style="margin-bottom: 0; margin-top: 14px; font-size: 15px; color: var(--muted);">
+          When writing in, please include your <strong>device model</strong>, <strong>iOS or Android version</strong>,
+          <strong>app version</strong>, and a short description of what happened.
+        </p>
+      </div>
+
+      <h2>Frequently Asked Questions</h2>
+      <div class="card">
+        <h3 style="margin-top: 0;">How do I restore purchases or my VIP Pass?</h3>
+        <p style="margin-bottom: 0;">
+          Open <strong>Shop</strong> or <strong>Settings</strong> inside the app and tap <strong>Restore Purchases</strong>
+          while signed in with the same Apple ID or Google account. You can manage or cancel auto-renewable VIP Pass
+          subscriptions anytime in your Apple ID or Google Play account settings.
+        </p>
+      </div>
+      <div class="card">
+        <h3 style="margin-top: 0;">Do I need an account to play?</h3>
+        <p style="margin-bottom: 0;">
+          No sign-in or account creation is required. Your campaign level, Daily Challenge archive, Mastery Road stars,
+          coins, boosters, and unlocked themes are stored locally on your device.
+        </p>
+      </div>
+      <div class="card">
+        <h3 style="margin-top: 0;">How do I manage ad preferences or request data deletion?</h3>
+        <p style="margin-bottom: 0;">
+          You can review or update privacy and consent choices anytime inside in-app <strong>Settings</strong> (or iOS Tracking
+          and Android Ad settings), or email <a href="mailto:nlk.linhnguyen@gmail.com">nlk.linhnguyen@gmail.com</a> for any
+          privacy or data deletion request.
+        </p>
+      </div>
+
+      <h2>Legal &amp; Policies</h2>
+      <ul>
+        <li><a href="policy-english/app-policy-hexa-sort.html">Privacy Policy</a></li>
+        <li><a href="policy-english/app-terms-hexa-sort.html">Terms of Use (EULA)</a></li>
+        <li><a href="index.html">All Apps by Linh Nguyen</a></li>
+      </ul>
+
+      <footer>
+        &copy; 2026 Linh Nguyen · Hexa Sort: Merge Puzzle
+      </footer>
+    </div>
+
+    <div data-lang="vi" hidden>
+      <header>
+        <h1>Hexa Sort: Merge Puzzle</h1>
+        <p class="meta"><strong>Mã gói ứng dụng:</strong> <code>com.linhnguyen.hexasort</code></p>
+        <p class="meta"><strong>Nhà phát triển:</strong> Linh Nguyen</p>
+        <p class="meta"><strong>Nền tảng:</strong> iOS &amp; Android</p>
+        <p class="meta"><strong>Email hỗ trợ:</strong> <a href="mailto:nlk.linhnguyen@gmail.com">nlk.linhnguyen@gmail.com</a></p>
+      </header>
+
+      <h2>Giới thiệu trò chơi</h2>
+      <p>
+        <strong>Hexa Sort: Merge Puzzle</strong> là trò chơi xếp chồng và hợp nhất ô lục giác kết hợp thư giãn và tính toán
+        chiến thuật. Đặt các chồng ô màu lên bàn lục giác để các màu giống nhau tự động bay sang hợp nhất, tích lũy đủ từ
+        10 ô trở lên để xóa khỏi bàn chơi và kích hoạt chuỗi combo <strong>SUPER</strong> liên hoàn.
+      </p>
+      <ul>
+        <li><strong>Biến cố giữa màn chơi:</strong> Xử lý các thử thách bất ngờ ở những màn cao hơn gồm <strong>Ambush Bomb</strong>, <strong>Frost Creep</strong> và <strong>Crate Drop</strong>.</li>
+        <li><strong>Thử thách hằng ngày &amp; Kho lưu trữ 30 ngày:</strong> Chơi màn mới mỗi ngày, quay lại các ngày trước trong Kho lưu trữ 30 ngày và mở bốn rương mốc <strong>Monthly Milestones</strong>.</li>
+        <li><strong>Đường Tinh Thông &amp; Giao diện:</strong> Vượt qua các chương, giữ chuỗi thắng để nhận thưởng xu, tích sao trên Đường Tinh Thông và mở khóa các chủ đề bàn chơi như <strong>Royal Obsidian</strong>.</li>
+        <li><strong>Trợ lực chiến thuật:</strong> Sử dụng <strong>Hammer</strong>, <strong>Swap</strong> và <strong>Refresh</strong> khi cần mở khoảng trống hoặc ghép combo lớn.</li>
+      </ul>
+
+      <h2 id="support-vi">Hỗ trợ &amp; Liên hệ</h2>
+      <div class="card">
+        <p style="margin-top: 0;">
+          Nếu bạn gặp lỗi, cần hỗ trợ về giao dịch mua hàng hoặc gói đăng ký, vui lòng gửi email trực tiếp cho nhà phát triển để được hỗ trợ sớm nhất.
+        </p>
+        <a class="cta" href="mailto:nlk.linhnguyen@gmail.com?subject=Hexa%20Sort%20Support">Gửi email hỗ trợ (nlk.linhnguyen@gmail.com)</a>
+        <p style="margin-bottom: 0; margin-top: 14px; font-size: 15px; color: var(--muted);">
+          Khi liên hệ, bạn vui lòng ghi kèm <strong>tên thiết bị</strong>, <strong>phiên bản iOS hoặc Android</strong>,
+          <strong>phiên bản ứng dụng</strong> và mô tả ngắn về vấn đề gặp phải.
+        </p>
+      </div>
+
+      <h2>Câu hỏi thường gặp</h2>
+      <div class="card">
+        <h3 style="margin-top: 0;">Làm sao để khôi phục giao dịch mua hoặc gói VIP?</h3>
+        <p style="margin-bottom: 0;">
+          Mở mục <strong>Cửa hàng</strong> hoặc <strong>Cài đặt</strong> trong ứng dụng rồi nhấn <strong>Khôi phục giao dịch</strong>
+          khi đang đăng nhập đúng tài khoản Apple ID hoặc Google đã mua. Bạn có thể quản lý hoặc hủy gia hạn gói VIP tự động
+          bất cứ lúc nào trong phần cài đặt tài khoản Apple ID hoặc Google Play.
+        </p>
+      </div>
+      <div class="card">
+        <h3 style="margin-top: 0;">Có cần tạo tài khoản để chơi không?</h3>
+        <p style="margin-bottom: 0;">
+          Không cần đăng nhập hay tạo tài khoản. Tiến độ màn chơi, Kho lưu trữ hằng ngày, sao Đường Tinh Thông, xu, trợ lực
+          và giao diện đã mở khóa đều được lưu cục bộ trên thiết bị của bạn.
+        </p>
+      </div>
+      <div class="card">
+        <h3 style="margin-top: 0;">Làm sao quản lý tùy chọn quảng cáo hoặc yêu cầu xóa dữ liệu?</h3>
+        <p style="margin-bottom: 0;">
+          Bạn có thể cập nhật lựa chọn đồng ý quyền riêng tư bất cứ lúc nào trong <strong>Cài đặt</strong> của ứng dụng (hoặc
+          quyền Theo dõi trên iOS và Quảng cáo trên Android), hoặc gửi email về <a href="mailto:nlk.linhnguyen@gmail.com">nlk.linhnguyen@gmail.com</a>
+          để yêu cầu hỗ trợ về quyền riêng tư hay xóa dữ liệu.
+        </p>
+      </div>
+
+      <h2>Pháp lý &amp; Chính sách</h2>
+      <ul>
+        <li><a href="policy-english/app-policy-hexa-sort.html">Chính sách quyền riêng tư</a></li>
+        <li><a href="policy-english/app-terms-hexa-sort.html">Điều khoản sử dụng (EULA)</a></li>
+        <li><a href="index.html">Tất cả ứng dụng của Linh Nguyen</a></li>
+      </ul>
+
+      <footer>
+        &copy; 2026 Linh Nguyen · Hexa Sort: Merge Puzzle
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    function setLang(l) {
+      var lang = l === 'vi' ? 'vi' : 'en';
+      document.documentElement.lang = lang;
+      document.title = lang === 'vi'
+        ? 'Hexa Sort: Merge Puzzle - Giới thiệu & Hỗ trợ'
+        : 'Hexa Sort: Merge Puzzle - Overview & Support';
+      document.querySelectorAll('[data-lang]').forEach(function (el) {
+        el.hidden = el.getAttribute('data-lang') !== lang;
+      });
+      document.querySelectorAll('.lang-btn').forEach(function (b) {
+        b.classList.toggle('active', b.getAttribute('data-set') === lang);
+      });
+      try { localStorage.setItem('hexa_sort_legal_lang', lang); } catch (e) {}
+    }
+    (function () {
+      var param = '';
+      try { param = new URLSearchParams(window.location.search).get('lang') || ''; } catch (e) {}
+      var saved = '';
+      try { saved = localStorage.getItem('hexa_sort_legal_lang') || ''; } catch (e) {}
+      var initial = 'en';
+      if (param === 'vi' || param === 'en') {
+        initial = param;
+      } else if (saved === 'vi' || saved === 'en') {
+        initial = saved;
+      } else if ((navigator.language || '').toLowerCase().indexOf('vi') === 0) {
+        initial = 'vi';
+      }
+      setLang(initial);
+    })();
+  </script>
+</body>
+</html>
